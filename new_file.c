@@ -3,5 +3,6 @@
 
 int main(void) {
     printf("Hello, Git!\n");
+    printf("Weather: rain\n");
     return 0;
 }
