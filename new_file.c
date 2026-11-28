@@ -2,7 +2,7 @@
 #include <stdio.h>
 
 int main(void) {
-    printf("Hello, Git!\n");
+    printf("Hello, Git! Weather project\n");
     printf("Weather: rain\n");
     return 0;
 }
